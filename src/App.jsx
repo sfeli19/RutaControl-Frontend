@@ -91,9 +91,12 @@ function App() {
       const result = await apiRequest("/api/auth/login", "", {
         method: "POST", body: JSON.stringify({ email, password })
       });
+      localStorage.setItem("rutacontrol_token", result.token);
+setToken(result.token);
+
       const [ordersData, couriersData] = await Promise.all([
-        apiRequest("/api/orders", result.token),
-        apiRequest("/api/couriers", result.token)
+  apiRequest("/api/orders", result.token),
+  apiRequest("/api/couriers", result.token)
       ]);
       localStorage.setItem("rutacontrol_token", result.token);
 setToken(result.token);
