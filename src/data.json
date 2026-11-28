@@ -1,0 +1,14 @@
+{
+  "user": {"name":"María Fernanda López","role":"Operador logístico"},
+  "couriers": [
+    {"id":1,"name":"Andrés Rodríguez","phone":"300 555 0101","active":true,"capacity":4},
+    {"id":2,"name":"Laura Martínez","phone":"310 555 0102","active":true,"capacity":3},
+    {"id":3,"name":"Carlos Gómez","phone":"320 555 0103","active":false,"capacity":4}
+  ],
+  "orders": [
+    {"id":1,"code":"PED-000123","customer":"Camila Torres","contact":"300 111 2233","origin":"Bodega principal","destination":"Calle 93 # 15-20, Bogotá","description":"Paquete mediano","status":"En tránsito","courierId":1,"created":"2026-10-25T08:20:00","history":[{"date":"25 oct · 08:20","title":"Pedido creado","detail":"El pedido fue registrado en el sistema."},{"date":"25 oct · 08:45","title":"Repartidor asignado","detail":"Andrés Rodríguez recibió la asignación."},{"date":"25 oct · 09:10","title":"En tránsito","detail":"El repartidor inició el recorrido."}]},
+    {"id":2,"code":"PED-000124","customer":"Juan David Pérez","contact":"301 222 3344","origin":"Bodega principal","destination":"Carrera 7 # 72-10, Bogotá","description":"Documentos","status":"Pendiente","courierId":null,"created":"2026-10-25T09:05:00","history":[{"date":"25 oct · 09:05","title":"Pedido creado","detail":"El pedido fue registrado en el sistema."}]},
+    {"id":3,"code":"PED-000125","customer":"Sofía Ramírez","contact":"302 333 4455","origin":"Centro de distribución","destination":"Avenida 19 # 100-45, Bogotá","description":"Caja pequeña","status":"Asignado","courierId":2,"created":"2026-10-25T09:35:00","history":[{"date":"25 oct · 09:35","title":"Pedido creado","detail":"El pedido fue registrado en el sistema."},{"date":"25 oct · 10:00","title":"Repartidor asignado","detail":"Laura Martínez recibió la asignación."}]},
+    {"id":4,"code":"PED-000126","customer":"Felipe Castro","contact":"303 444 5566","origin":"Bodega principal","destination":"Calle 26 # 68-50, Bogotá","description":"Paquete grande","status":"Entregado","courierId":1,"created":"2026-10-24T14:10:00","history":[{"date":"24 oct · 14:10","title":"Pedido creado","detail":"El pedido fue registrado en el sistema."},{"date":"24 oct · 14:30","title":"Repartidor asignado","detail":"Andrés Rodríguez recibió la asignación."},{"date":"24 oct · 15:20","title":"En tránsito","detail":"El repartidor inició el recorrido."},{"date":"24 oct · 16:05","title":"Entregado","detail":"Entrega completada."}]}
+  ]
+}
